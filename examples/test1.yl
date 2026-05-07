@@ -1,0 +1,5 @@
+kaa x = 5
+kaa y = 10
+kaa z = x + y
+
+agarsiisi z
